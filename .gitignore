@@ -1,0 +1,51 @@
+# ----------------------------------------------------------------------------
+# 1. FOLDER SAMPAH UNITY (WAJIB ADA)
+# Folder ini isinya bergiga-giga dan bisa dibuat ulang otomatis oleh Unity.
+# Jangan pernah di-upload!
+# ----------------------------------------------------------------------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# ----------------------------------------------------------------------------
+# 2. FILE GENERATE DARI VISUAL STUDIO / VS CODE
+# File ini hanya settingan editor di laptopmu, tidak perlu di-upload.
+# ----------------------------------------------------------------------------
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# ----------------------------------------------------------------------------
+# 3. FILE SAMPAH SISTEM OPERASI (Windows & Mac)
+# ----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ----------------------------------------------------------------------------
+# 4. LAIN-LAIN (Backup file, crash reports)
+# ----------------------------------------------------------------------------
+sysinfo.txt
+*.stackdump
