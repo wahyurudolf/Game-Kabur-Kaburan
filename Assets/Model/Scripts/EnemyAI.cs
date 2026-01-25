@@ -75,13 +75,14 @@ public class EnemyAI : MonoBehaviour
         // Matikan animasi gerak (biar diam saat game over)
         animator.SetBool("isCrawling", false);
 
-        Debug.Log("GAME OVER! ANDA TERTANGKAP!");
-        
-        // Munculkan cursor mouse lagi (jika disembunyikan)
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
-
-        // Hentikan waktu game (Pause)
-        Time.timeScale = 0; 
+        GameOverUI uiScript = FindObjectOfType<GameOverUI>();
+        if (uiScript != null)
+        {
+            uiScript.MunculkanGameOver();
+        }
+        else
+        {
+            Debug.Log("Script GameOverUI tidak ditemukan di scene!");
+        } 
     }
 }

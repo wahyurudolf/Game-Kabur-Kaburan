@@ -15,9 +15,18 @@ public class GameTimer : MonoBehaviour
         }
         else
         {
-            gameEnded = true;
-            Debug.Log("Waktu Habis! Survivor Menang!");
-            Time.timeScale = 0; // Hentikan game
+            if (!gameEnded)
+            {
+                gameEnded = true;
+                Debug.Log("Waktu Habis! Survivor Menang!");
+
+                // Cari script UI dan panggil fungsi MENANG
+                GameOverUI uiScript = FindObjectOfType<GameOverUI>();
+                if (uiScript != null)
+                {
+                    uiScript.MunculkanMenang();
+                }
+            }
         }
     }
 
